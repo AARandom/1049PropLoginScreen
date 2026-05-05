@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login Screens</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        font-family: "Georgia", "Times New Roman", serif;
+        background: #f5f1e8;
+        color: #241c15;
+      }
+      .wrap {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 48px 20px 80px;
+      }
+      h1 {
+        font-size: 40px;
+        margin: 0 0 10px;
+        letter-spacing: -0.5px;
+      }
+      p {
+        font-size: 18px;
+        line-height: 1.6;
+        margin: 0 0 32px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: #fffaf0;
+        border: 1px solid #e3d6bd;
+        border-radius: 16px;
+        padding: 22px;
+        box-shadow: 0 12px 28px rgba(36, 28, 21, 0.08);
+      }
+      .card h2 {
+        margin: 0 0 8px;
+        font-size: 22px;
+      }
+      .card p {
+        margin: 0 0 16px;
+        font-size: 16px;
+      }
+      .card a {
+        display: inline-block;
+        text-decoration: none;
+        background: #241c15;
+        color: #fffaf0;
+        padding: 10px 14px;
+        border-radius: 10px;
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
+      .note {
+        margin-top: 28px;
+        font-size: 14px;
+        color: #5d4d3f;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Sample Login Screens</h1>
+      <p>
+        Two static pages for GitHub Pages: a barebones basic login and a modern,
+        elaborate design. Pick one or keep both.
+      </p>
+      <section class="grid">
+        <article class="card">
+          <h2>Basic Login</h2>
+          <p>Minimal layout, plain styling, clear labels.</p>
+          <a href="basic.html">Open basic</a>
+        </article>
+        <article class="card">
+          <h2>Modern Login</h2>
+          <p>Bold typography, layered gradients, and animated elements.</p>
+          <a href="modern.html">Open modern</a>
+        </article>
+      </section>
+      <p class="note">These are static mockups (no real auth).</p>
+    </main>
+  </body>
+</html>
